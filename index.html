@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olive Edge | Farm Direct Potato Supply</title>
+    <meta
+      name="description"
+      content="Professional potato supply storefront for farm-direct fresh potatoes, graded lots, wholesale sacks, and WhatsApp inquiries."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="promo-bar">
+      <div class="container promo-bar__inner">
+        <span>Farm-direct potato supply</span>
+        <span>Bulk sacks and graded lots available</span>
+        <span>WhatsApp inquiries for current rates</span>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container">
+        <div class="nav-shell">
+          <button class="icon-button nav-toggle" type="button" aria-label="Open navigation" data-menu-open>
+            <i data-lucide="menu"></i>
+          </button>
+
+          <a class="brand" href="#home" aria-label="Olive Edge home">
+            <span class="brand__mark">
+              <img src="assets/olive-edge-logo.jpeg" alt="Olive Edge logo" />
+            </span>
+            <span class="brand__text">
+              <strong>Olive Edge</strong>
+              <small>Potato Supply</small>
+            </span>
+          </a>
+
+          <nav class="desktop-nav" aria-label="Primary navigation">
+            <div class="nav-item">
+              <a href="#products">Products</a>
+              <div class="flyout">
+                <a href="#products" data-filter-link="all">
+                  <span>Full catalog</span>
+                  <strong>All Potato Lots</strong>
+                  <em>Fresh, graded, seed, and bulk supply.</em>
+                </a>
+                <a href="#products" data-filter-link="fresh">
+                  <span>New crop</span>
+                  <strong>Fresh Table Potatoes</strong>
+                  <em>Clean harvest lots for retail and kitchen use.</em>
+                </a>
+                <a href="#products" data-filter-link="bulk">
+                  <span>Wholesale</span>
+                  <strong>Bulk Jute Sacks</strong>
+                  <em>Large volume dispatch for traders and vendors.</em>
+                </a>
+              </div>
+            </div>
+            <a href="#quality">Quality</a>
+            <a href="#process">Process</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+          </nav>
+
+          <div class="nav-actions">
+            <a class="ghost-action" href="#contact">
+              <i data-lucide="phone-call"></i>
+              <span>Enquire</span>
+            </a>
+            <button class="icon-button inquiry-button" type="button" aria-label="Open inquiry list" data-inquiry-open>
+              <i data-lucide="shopping-bag"></i>
+              <span class="inquiry-count" data-inquiry-count>0</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <aside class="mobile-panel" aria-hidden="true" data-menu-panel>
+      <div class="mobile-panel__head">
+        <span>Olive Edge</span>
+        <button class="icon-button" type="button" aria-label="Close navigation" data-menu-close>
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <a href="#products" data-mobile-link>Products</a>
+      <a href="#quality" data-mobile-link>Quality</a>
+      <a href="#process" data-mobile-link>Process</a>
+      <a href="#gallery" data-mobile-link>Gallery</a>
+      <a href="#contact" data-mobile-link>Contact</a>
+      <a class="mobile-panel__cta" href="#" data-whatsapp-link data-mobile-link>
+        <i data-lucide="message-circle"></i>
+        WhatsApp Inquiry
+      </a>
+    </aside>
+
+    <div class="page-shade" data-overlay></div>
+
+    <main id="home">
+      <section class="hero">
+        <img class="hero__image" src="assets/potato-bags-field.jpeg" alt="Fresh potatoes packed in jute sacks across a field" />
+        <div class="hero__overlay"></div>
+        <div class="container hero__content">
+          <div class="hero__copy">
+            <p class="eyebrow">Fresh crop / wholesale supply</p>
+            <h1>Premium Potatoes From Field To Market</h1>
+            <p class="hero__lead">
+              Farm-sourced potatoes sorted for size, packed for movement, and ready for retailers, kitchens,
+              wholesalers, and food service buyers.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary" href="#products">
+                View Products
+                <i data-lucide="arrow-right"></i>
+              </a>
+              <a class="button button--light" href="#" data-whatsapp-link>
+                <i data-lucide="message-circle"></i>
+                WhatsApp Rates
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-card" aria-label="Harvest summary">
+            <div>
+              <span>Current focus</span>
+              <strong>Fresh harvest lots</strong>
+            </div>
+            <dl>
+              <div>
+                <dt>Pack sizes</dt>
+                <dd>25 kg / 50 kg sacks</dd>
+              </div>
+              <div>
+                <dt>Sorting</dt>
+                <dd>Size graded and checked</dd>
+              </div>
+              <div>
+                <dt>Orders</dt>
+                <dd>WhatsApp confirmation</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-strip" aria-label="Supply highlights">
+        <div class="container intro-strip__grid">
+          <div>
+            <i data-lucide="leaf"></i>
+            <span>Farm Fresh</span>
+          </div>
+          <div>
+            <i data-lucide="scale"></i>
+            <span>Graded Lots</span>
+          </div>
+          <div>
+            <i data-lucide="package-check"></i>
+            <span>Jute Sack Packing</span>
+          </div>
+          <div>
+            <i data-lucide="truck"></i>
+            <span>Bulk Dispatch</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section product-section" id="products">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow eyebrow--dark">Product catalog</p>
+            <h2>Potato Supply Built For Trade</h2>
+            <p>
+              Fresh, bulk, and seed-focused lots presented for clear trade discussion and faster buyer decisions.
+            </p>
+          </div>
+
+          <div class="filter-bar" aria-label="Product filters">
+            <button class="filter-button is-active" type="button" data-filter="all">
+              <i data-lucide="grid-2x2"></i>
+              All
+            </button>
+            <button class="filter-button" type="button" data-filter="fresh">
+              <i data-lucide="leaf"></i>
+              Fresh
+            </button>
+            <button class="filter-button" type="button" data-filter="bulk">
+              <i data-lucide="package"></i>
+              Bulk
+            </button>
+            <button class="filter-button" type="button" data-filter="seed">
+              <i data-lucide="sprout"></i>
+              Seed
+            </button>
+          </div>
+
+          <div class="product-grid" data-product-grid></div>
+        </div>
+      </section>
+
+      <section class="campaign-section" id="quality">
+        <div class="container campaign-grid">
+          <div class="campaign-copy">
+            <p class="eyebrow">Quality standard / field issue</p>
+            <h2>Clean Sorting. Strong Packing. Consistent Supply.</h2>
+            <p>
+              A professional buying experience for potato traders and commercial buyers, with clear lot details,
+              visual crop confidence, and fast inquiry handoff.
+            </p>
+            <a class="button button--outline" href="#" data-whatsapp-link>
+              <i data-lucide="message-circle"></i>
+              Discuss Requirement
+            </a>
+          </div>
+
+          <div class="quality-board">
+            <article>
+              <span>01</span>
+              <h3>Field Selection</h3>
+              <p>Crop lots are sourced from active potato fields and prepared around buyer volume.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Manual Sorting</h3>
+              <p>Visible quality checks help separate table, bulk, and seed-purpose lots.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Market Ready</h3>
+              <p>Jute sack packing and lot planning support wholesale movement and quick dispatch.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process-section" id="process">
+        <div class="container process-layout">
+          <div class="process-image">
+            <img src="assets/potato-green-field.jpeg" alt="Green potato crop field in misty morning conditions" />
+          </div>
+          <div class="process-copy">
+            <p class="eyebrow eyebrow--dark">From crop to buyer</p>
+            <h2>Designed Like A Storefront, Managed Like A Supply Desk</h2>
+            <div class="steps">
+              <div>
+                <span>01</span>
+                <strong>Share Requirement</strong>
+                <p>Choose product type, quantity, location, and preferred packing.</p>
+              </div>
+              <div>
+                <span>02</span>
+                <strong>Confirm Lot Details</strong>
+                <p>Receive availability, grade, sack size, and rate confirmation on WhatsApp.</p>
+              </div>
+              <div>
+                <span>03</span>
+                <strong>Dispatch Planning</strong>
+                <p>Coordinate pickup or delivery details after buyer confirmation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="container">
+          <div class="section-heading section-heading--light">
+            <p class="eyebrow">Harvest gallery</p>
+            <h2>Real Crop Photos, Clear Buyer Confidence</h2>
+          </div>
+          <div class="gallery-grid">
+            <img src="assets/potato-hand-sorting.jpeg" alt="Hands sorting potatoes on jute sack" />
+            <img src="assets/potato-harvest-sorting.jpeg" alt="Workers sorting harvested potatoes" />
+            <img src="assets/potato-jute-pile.jpeg" alt="Potatoes piled on jute sacks" />
+            <img src="assets/potato-large-harvest.jpeg" alt="Large harvested potato lot on field soil" />
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow eyebrow--dark">Trade desk</p>
+            <h2>Send Your Potato Requirement On WhatsApp</h2>
+            <p>
+              Share quantity, destination, pack size, and product type for lot-wise availability, rates, and dispatch
+              discussion.
+            </p>
+            <div class="contact-actions">
+              <a class="button button--primary" href="#" data-whatsapp-link>
+                <i data-lucide="message-circle"></i>
+                Start WhatsApp Chat
+              </a>
+              <button class="button button--soft" type="button" data-inquiry-open>
+                <i data-lucide="shopping-bag"></i>
+                View Inquiry List
+              </button>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div>
+              <i data-lucide="map-pin"></i>
+              <span>Supply Region</span>
+              <strong>Farm-direct potato network</strong>
+            </div>
+            <div>
+              <i data-lucide="clock-3"></i>
+              <span>WhatsApp</span>
+              <strong>+91 8955712839</strong>
+            </div>
+            <div>
+              <i data-lucide="file-check-2"></i>
+              <span>Commercial</span>
+              <strong>Rates shared by lot and quantity</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand brand--footer" href="#home">
+            <span class="brand__mark">
+              <img src="assets/olive-edge-logo.jpeg" alt="Olive Edge logo" />
+            </span>
+            <span class="brand__text">
+              <strong>Olive Edge</strong>
+              <small>Potato Supply</small>
+            </span>
+          </a>
+          <p>Professional potato product catalog with WhatsApp-led inquiries for buyers and traders.</p>
+        </div>
+        <div>
+          <span>Catalog</span>
+          <a href="#products">Fresh potatoes</a>
+          <a href="#products">Bulk sacks</a>
+          <a href="#products">Seed lots</a>
+        </div>
+        <div>
+          <span>Company</span>
+          <a href="#quality">Quality</a>
+          <a href="#process">Process</a>
+          <a href="#gallery">Gallery</a>
+        </div>
+        <div>
+          <span>Contact</span>
+          <a href="#" data-whatsapp-link>WhatsApp: +91 8955712839</a>
+          <a href="#contact">Trade desk</a>
+        </div>
+      </div>
+    </footer>
+
+    <aside class="inquiry-drawer" aria-hidden="true" data-inquiry-drawer>
+      <div class="inquiry-drawer__head">
+        <div>
+          <span>Inquiry list</span>
+          <strong>Selected Products</strong>
+        </div>
+        <button class="icon-button" type="button" aria-label="Close inquiry list" data-inquiry-close>
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="inquiry-drawer__body" data-inquiry-items></div>
+      <div class="inquiry-drawer__footer">
+        <a class="button button--primary button--full" href="#" data-inquiry-whatsapp>
+          <i data-lucide="message-circle"></i>
+          Send Inquiry On WhatsApp
+        </a>
+        <button class="clear-button" type="button" data-clear-inquiry>Clear list</button>
+      </div>
+    </aside>
+
+    <a class="floating-whatsapp" href="#" aria-label="Open WhatsApp inquiry" data-whatsapp-link>
+      <i data-lucide="message-circle"></i>
+    </a>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
